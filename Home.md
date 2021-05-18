@@ -1,1 +1,1 @@
-https://github.com/AlproITS/StrukturData
+https://github.com/AlproITS/StrukturData/wiki
